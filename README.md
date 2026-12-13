@@ -11,7 +11,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/Ankit-india?tab=repositories](https://github.com/Ankit-india?tab=repositories)
 
-- 💬 Ask me about **Java, Spring Boot Microservices**
+- 💬 Ask me about **Python, Fast API, Django, Java, Spring Boot Microservices**
 
 - 📫 How to reach me **ankitkr00.india@gmail.com**
 
